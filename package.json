@@ -1,1 +1,7 @@
-{ "name": "christmas-cards", "private": true, "engines": { "node": "20.x" } }
+{
+  "name": "christmas-cards",
+  "private": true,
+  "engines": {
+    "node": "26.x"
+  }
+}
